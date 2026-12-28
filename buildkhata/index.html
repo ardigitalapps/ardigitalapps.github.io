@@ -6,43 +6,76 @@
   <title>BuildKhata — Offline Billing, PDF Invoice &amp; Khata App</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.65; }
-    header { background: #1E40AF; color: #FFFFFF; padding: 44px 20px; text-align: center; }
-    header h1 { font-size: 30px; margin-bottom: 8px; }
-    header p { color: #E2E8F0; max-width: 620px; margin: 0 auto; }
-    main { max-width: 820px; margin: 28px auto; padding: 0 20px; }
-    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 24px; margin-bottom: 20px; }
-    h2 { font-size: 20px; color: #0F172A; margin-bottom: 12px; }
-    ul { padding-left: 20px; color: #334155; }
-    li { margin-bottom: 8px; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0F172A 0%, #1E40AF 100%); color: #FFFFFF; padding: 48px 20px; text-align: center; }
+    .pill { display: inline-block; background: rgba(255,255,255,0.16); color: #F8FAFC; font-size: 12px; font-weight: 700; letter-spacing: 0.6px; padding: 5px 14px; border-radius: 999px; margin-bottom: 12px; }
+    header h1 { font-size: 32px; margin-bottom: 8px; }
+    header p { color: #E2E8F0; max-width: 620px; margin: 0 auto; font-size: 15px; }
+    main { max-width: 880px; margin: 28px auto; padding: 0 18px; }
+    .section-title { font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .fcard { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.03); }
+    .fcard h3 { font-size: 16px; color: #1E40AF; margin-bottom: 6px; }
+    .fcard p { font-size: 14px; color: #334155; }
+    .box { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 22px; margin-bottom: 20px; }
     .btn { display: inline-block; background: #1E40AF; color: #FFFFFF; text-decoration: none; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 14px; margin-right: 10px; margin-top: 8px; }
     .btn.outline { background: #FFFFFF; color: #1E40AF; border: 1.5px solid #1E40AF; }
-    footer { text-align: center; padding: 24px 20px; color: #64748B; font-size: 14px; }
+    footer { text-align: center; padding: 24px 20px; color: #64748B; font-size: 14px; border-top: 1px solid #E2E8F0; margin-top: 28px; }
     footer a { color: #1E40AF; text-decoration: none; }
   </style>
 </head>
 <body>
   <header>
+    <div class="pill">OFFLINE ANDROID APP • AR DIGITAL APPS</div>
     <h1>BuildKhata</h1>
-    <p>Offline Billing, PDF Invoice, UPI QR, Customer Khata &amp; Staff App for Indian Shops</p>
+    <p>Offline Billing, PDF Invoice, UPI QR, Customer &amp; Purchase Khata, Stock, Staff &amp; Reports for Indian Shops</p>
   </header>
   <main>
-    <div class="card">
-      <h2>Key Features</h2>
-      <ul>
-        <li><strong>Fast Billing &amp; Quotations:</strong> Create Bills, Advance Receipts, and Quotations in seconds.</li>
-        <li><strong>PDF &amp; Thermal Printing:</strong> Export A4/A5 PDF invoices, 80mm/58mm thermal receipts, and WhatsApp text parchi.</li>
-        <li><strong>UPI QR &amp; Full Paid Stamp:</strong> Accept payments faster with shop UPI QR codes, split payments (Cash + UPI), and automatic Full Paid stamps.</li>
-        <li><strong>Customer Khata (Udhaar / Jama):</strong> Track pending dues, partial payments, payment history, and due dates.</li>
-        <li><strong>Multi-Shop, Staff &amp; Price Card:</strong> Manage multiple shops, staff records, and quick rate lists offline.</li>
-        <li><strong>Local Privacy &amp; Backup:</strong> PIN/Biometric App Lock, Privacy Mode, and local Backup &amp; Restore.</li>
-      </ul>
+    <h2 class="section-title">Complete Business Features</h2>
+    <div class="grid">
+      <div class="fcard">
+        <h3>Fast Billing &amp; Quotations</h3>
+        <p>Create Bills, Advance Receipts, Quotations, Return Notes, and Recurring Invoices in seconds.</p>
+      </div>
+      <div class="fcard">
+        <h3>PDF, Thermal &amp; WhatsApp</h3>
+        <p>Generate A4/A5 PDF invoices, 80mm/58mm Bluetooth thermal printer receipts, and WhatsApp text parchi.</p>
+      </div>
+      <div class="fcard">
+        <h3>UPI QR &amp; Full Paid Stamp</h3>
+        <p>Built-in shop UPI QR codes, Cash + UPI split payments, payment history, and automatic Full Paid stamps.</p>
+      </div>
+      <div class="fcard">
+        <h3>Customer &amp; Purchase Khata</h3>
+        <p>Track customer udhaar/jama, due dates, partial payments, and supplier purchase bills in one place.</p>
+      </div>
+      <div class="fcard">
+        <h3>Stock &amp; Price Card</h3>
+        <p>Monitor live shop inventory levels and keep a quick customer rate list / price card ready anytime.</p>
+      </div>
+      <div class="fcard">
+        <h3>Reports &amp; Offline Insights</h3>
+        <p>View sales summaries, pending dues, business reports, and smart offline insights without internet.</p>
+      </div>
+      <div class="fcard">
+        <h3>Multi-Shop &amp; Digital Signature</h3>
+        <p>Manage multiple shops with custom logos, authorized digital signature pad, and 12 clean themes.</p>
+      </div>
+      <div class="fcard">
+        <h3>Staff, Privacy &amp; Backup</h3>
+        <p>Manage staff records with PIN/Biometric App Lock, Privacy Mode, and easy local Backup &amp; Restore.</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2 class="section-title">App Details &amp; Support</h2>
+      <p style="color:#334155; font-size:15px;">
+        <strong>Package ID:</strong> <code>com.buildkhata.app</code><br />
+        <strong>Developer:</strong> AR Digital Apps<br />
+        <strong>Support Email:</strong> <a href="mailto:ardigitalapps@gmail.com" style="color:#1E40AF;">ardigitalapps@gmail.com</a>
+      </p>
       <a class="btn" href="./privacy.html">Read Privacy Policy</a>
       <a class="btn outline" href="../">Back to AR Digital Apps</a>
-    </div>
-    <div class="card">
-      <h2>Support</h2>
-      <p>Package ID: <code>com.buildkhata.app</code><br />Developer: AR Digital Apps<br />Email: <a href="mailto:ardigitalapps@gmail.com">ardigitalapps@gmail.com</a></p>
     </div>
   </main>
   <footer>
