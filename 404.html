@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Redirecting... | AR Digital Apps</title>
+<script>
+(function(){
+  var p = window.location.pathname;
+  var lower = p.toLowerCase();
+  if (lower.indexOf('/buildkhata') === 0) {
+    window.location.replace('/buildkhata/' + (lower.indexOf('privacy') !== -1 ? 'privacy.html' : ''));
+  } else {
+    window.location.replace('/');
+  }
+})();
+</script>
+</head>
+<body>Redirecting to <a href="/">AR Digital Apps</a>...</body>
+</html>
